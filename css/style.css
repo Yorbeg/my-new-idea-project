@@ -1,0 +1,367 @@
+```css
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --gold: #d4af37;
+    --gold-light: #f5d76e;
+    --black: #080808;
+    --dark: #111111;
+    --card: #171717;
+    --white: #ffffff;
+    --gray: #aaaaaa;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: var(--black);
+    color: var(--white);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: 0.3s;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 14px;
+    margin: 25px 0;
+}
+
+.nav {
+    width: 100%;
+    min-height: 85px;
+    padding: 20px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    background: #0c0c0c;
+    border-bottom: 1px solid #302711;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    color: var(--gold);
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+nav a {
+    font-size: 12px;
+    font-weight: 600;
+    color: #dddddd;
+    letter-spacing: 0.5px;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+.hero {
+    min-height: 600px;
+    padding: 90px 8%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: #101010;
+    border-bottom: 1px solid #302711;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 6vw, 70px);
+    font-weight: 800;
+    color: var(--gold);
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    max-width: 750px;
+    font-size: 17px;
+    color: var(--gray);
+    margin-bottom: 20px;
+}
+
+.hero img {
+    max-width: 850px;
+    height: 380px;
+    border: 1px solid #4c3b14;
+    box-shadow: 0 15px 50px #00000080;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 35px;
+    margin-top: 20px;
+    background: var(--gold);
+    color: #080808;
+    border-radius: 5px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: var(--gold-light);
+    transform: translateY(-4px);
+}
+
+.section {
+    width: 100%;
+    padding: 85px 8%;
+    text-align: center;
+    border-bottom: 1px solid #252525;
+}
+
+.section h1,
+.section h2 {
+    color: var(--gold);
+    margin-bottom: 25px;
+}
+
+.section h1 {
+    font-size: 42px;
+}
+
+.section h2 {
+    font-size: 28px;
+}
+
+.section h3 {
+    color: var(--gold-light);
+    margin: 15px 0;
+}
+
+.section p {
+    max-width: 850px;
+    margin: 15px auto;
+    color: var(--gray);
+    font-size: 15px;
+}
+
+.section img {
+    max-width: 900px;
+    margin: 30px auto;
+    border: 1px solid #443719;
+}
+
+.section a {
+    color: var(--gold);
+    font-weight: 600;
+}
+
+.section a:hover {
+    color: var(--gold-light);
+}
+
+.card {
+    display: inline-block;
+    vertical-align: top;
+    width: 30%;
+    min-width: 250px;
+    margin: 15px 1%;
+    padding: 25px;
+    background: var(--card);
+    border: 1px solid #332b18;
+    border-radius: 14px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: var(--gold);
+    box-shadow: 0 10px 35px #d4af371c;
+}
+
+.card img {
+    width: 100%;
+    height: 210px;
+    margin: 0 0 20px;
+    border: none;
+}
+
+.card h2 {
+    color: var(--gold);
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+footer {
+    padding: 60px 8% 30px;
+    text-align: center;
+    background: #050505;
+    border-top: 1px solid #473819;
+}
+
+footer h2 {
+    color: var(--gold);
+    font-size: 32px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+footer p {
+    color: var(--gray);
+    font-size: 13px;
+    margin: 8px 0;
+}
+
+input {
+    width: 100%;
+    max-width: 350px;
+    padding: 15px;
+    margin: 10px;
+    background: #171717;
+    border: 1px solid #55451e;
+    border-radius: 6px;
+    color: white;
+    outline: none;
+}
+
+input:focus {
+    border-color: var(--gold);
+}
+
+button {
+    padding: 14px 35px;
+    background: var(--gold);
+    color: #080808;
+    border: none;
+    border-radius: 5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: var(--gold-light);
+    transform: translateY(-3px);
+}
+
+label {
+    display: block;
+    color: var(--gold);
+    margin-top: 20px;
+}
+
+form {
+    width: 100%;
+    max-width: 450px;
+    margin: 30px auto;
+    padding: 30px;
+    background: var(--card);
+    border: 1px solid #443719;
+    border-radius: 12px;
+}
+
+form span {
+    color: var(--gold);
+    font-weight: 700;
+}
+
+@media (max-width: 1000px) {
+    .nav {
+        flex-direction: column;
+        padding: 20px 4%;
+    }
+
+    nav {
+        gap: 14px;
+    }
+
+    .card {
+        width: 45%;
+    }
+}
+
+@media (max-width: 600px) {
+    .nav {
+        position: relative;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    .hero {
+        padding: 65px 5%;
+        min-height: auto;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .hero img {
+        height: 230px;
+    }
+
+    .section {
+        padding: 60px 5%;
+    }
+
+    .section h1 {
+        font-size: 32px;
+    }
+
+    .section h2 {
+        font-size: 24px;
+    }
+
+    .card {
+        width: 100%;
+        margin: 15px 0;
+    }
+
+    img {
+        height: 220px;
+    }
+
+    footer {
+        padding: 45px 5% 25px;
+    }
+}
